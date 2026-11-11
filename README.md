@@ -1,10 +1,10 @@
 # Hi, I'm Abdullah Alkhatib 👋
 
-### Full Stack Software Engineer | MERN Stack Developer
+### Full Stack Software Engineer
 
 I'm a recent Software Engineering graduate focused on building modern, responsive, and scalable full-stack web applications.
 
-My main stack is **MERN**, with experience in **JavaScript, TypeScript, React.js, Node.js, Express.js, and MongoDB**. I'm also familiar with **Angular** and **Flutter**.
+I have experience in frontend and backend development using **React.js, Angular, Node.js, Express.js, C#, and ASP.NET Core**. I'm also experienced with **JavaScript, TypeScript, MongoDB, and SQL Server**, with an interest in building scalable applications and learning modern software engineering technologies.
 
 ---
 
@@ -12,14 +12,16 @@ My main stack is **MERN**, with experience in **JavaScript, TypeScript, React.js
 
 - 🎓 Recent B.Sc. Software Engineering Graduate — Jordan University of Science and Technology
 - 💻 Focused on Full Stack Web Development
-- ⚛️ Main Stack: MERN
+- ⚛️ Frontend Development with React.js
+- 🅰️ Familiar with Angular
+- ⚙️ Backend Development with Node.js, Express.js, and ASP.NET Core
 - 🔐 Authentication & Authorization with JWT
 - 🔌 RESTful API Development
 - ⚡ Real-Time Applications with Socket.IO
 - ☁️ Cloudinary Integration
+- 🗄️ Database Integration with MongoDB and SQL Server
 - 🤖 AI Integration & Image Analysis
 - 📱 Familiar with Flutter
-- 🅰️ Familiar with Angular
 - 🌱 Always learning and improving my development skills
 
 ---
@@ -29,37 +31,38 @@ My main stack is **MERN**, with experience in **JavaScript, TypeScript, React.js
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts" />
+  <img src="https://skillicons.dev/icons?i=js,ts,cs" />
 </p>
 
 ### Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,angular" />
 </p>
 
 ### Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet" />
 </p>
 
 ### Database
 
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="48" height="48" />
 </p>
 
 ### Familiar With
 
 <p>
-  <img src="https://skillicons.dev/icons?i=angular,flutter,dart" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart" />
 </p>
 
 ### Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,visualstudio,vscode" />
 </p>
 
 ---
@@ -76,6 +79,7 @@ My main stack is **MERN**, with experience in **JavaScript, TypeScript, React.js
 - Responsive User Interfaces
 - Admin Dashboards
 - Cloud Image Uploads
+- Employee Management Systems
 
 ---
 
@@ -141,12 +145,34 @@ A full-stack AI-powered chat application built using TypeScript on both the fron
 
 ---
 
+### 👥 HR Management System
+
+A full-stack Human Resources Management System built using Angular and ASP.NET Core Web API.
+
+**Tech:** Angular · TypeScript · C# · ASP.NET Core Web API · Entity Framework Core · SQL Server
+
+**Features:**
+- Employee management
+- Department management
+- Manager assignment
+- Vacation management
+- Authentication & Authorization
+- Employee image upload
+- RESTful API integration
+- Responsive user interface
+
+🔗 [View Repository](https://github.com/Abdullah-Alkhaatib/HR)
+
+🌐 [Live Demo](https://hr-nnnn.onrender.com/#/employees)
+
+---
+
 ## 📚 Currently Learning
 
 - Angular
-- Flutter
 - Scalable Web Application Architecture
 - Modern Frontend Development
+- Advanced ASP.NET Core Development
 
 ---
 
