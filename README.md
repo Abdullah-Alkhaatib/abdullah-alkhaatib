@@ -4,7 +4,7 @@
 
 I'm a recent Software Engineering graduate focused on building modern, responsive, and scalable full-stack web applications.
 
-I have experience in frontend and backend development using **React.js, Angular, Node.js, Express.js, C#, and ASP.NET Core**. I'm also experienced with **JavaScript, TypeScript, MongoDB, and SQL Server**, with an interest in building scalable applications and learning modern software engineering technologies.
+I have experience in frontend and backend development using **React.js, Angular, Node.js, Express.js, C#, and ASP.NET Core**. I work with **JavaScript, TypeScript, MongoDB, and SQL Server**, and I'm passionate about building practical applications and continuously improving my software engineering skills.
 
 ---
 
@@ -12,8 +12,7 @@ I have experience in frontend and backend development using **React.js, Angular,
 
 - 🎓 Recent B.Sc. Software Engineering Graduate — Jordan University of Science and Technology
 - 💻 Focused on Full Stack Web Development
-- ⚛️ Frontend Development with React.js
-- 🅰️ Familiar with Angular
+- ⚛️ Frontend Development with React.js and Angular
 - ⚙️ Backend Development with Node.js, Express.js, and ASP.NET Core
 - 🔐 Authentication & Authorization with JWT
 - 🔌 RESTful API Development
@@ -79,8 +78,6 @@ I have experience in frontend and backend development using **React.js, Angular,
 - Responsive User Interfaces
 - Admin Dashboards
 - Cloud Image Uploads
-- Employee Management Systems
-
 ---
 
 ## 🚀 Featured Projects
@@ -151,13 +148,12 @@ A full-stack Human Resources Management System built using Angular and ASP.NET C
 
 **Tech:** Angular · TypeScript · C# · ASP.NET Core Web API · Entity Framework Core · SQL Server
 
-**Features:**
-- Employee management
-- Department management
-- Manager assignment
-- Vacation management
+**Modules & Features:**
+
+- **Employee Management:** Employee records, manager assignment, and image upload
+- **Department Management:** Department records and management
+- **Vacation Management:** Vacation requests and management
 - Authentication & Authorization
-- Employee image upload
 - RESTful API integration
 - Responsive user interface
 
