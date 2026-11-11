@@ -17,6 +17,7 @@ My main stack is **MERN**, with experience in **JavaScript, TypeScript, React.js
 - 🔌 RESTful API Development
 - ⚡ Real-Time Applications with Socket.IO
 - ☁️ Cloudinary Integration
+- 🤖 AI Integration & Image Analysis
 - 📱 Familiar with Flutter
 - 🅰️ Familiar with Angular
 - 🌱 Always learning and improving my development skills
@@ -71,6 +72,7 @@ My main stack is **MERN**, with experience in **JavaScript, TypeScript, React.js
 - CRUD Applications
 - Database Integration
 - Real-Time Communication
+- AI Integration & Image Analysis
 - Responsive User Interfaces
 - Admin Dashboards
 - Cloud Image Uploads
@@ -116,6 +118,26 @@ A full-stack blog platform built using the MERN stack.
 - RESTful APIs
 
 🔗 [View Repository](https://github.com/Abdullah-Alkhaatib/blog-pro-12-8-2025)
+
+---
+
+### 🤖 AI Chat Application
+
+A full-stack AI-powered chat application built using TypeScript on both the frontend and backend.
+
+**Tech:** React.js · TypeScript · Node.js · Express.js · AI Integration
+
+**Features:**
+- AI-powered text conversations
+- Intelligent question answering
+- Image upload and analysis
+- AI-generated responses based on uploaded images
+- TypeScript-based frontend and backend
+- Responsive user interface
+
+🔗 [View Repository](https://github.com/Abdullah-Alkhaatib/CHAT--AI)
+
+🌐 [Live Demo](https://chatabd.netlify.app)
 
 ---
 
