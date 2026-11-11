@@ -175,7 +175,7 @@ A full-stack Human Resources Management System built using Angular and ASP.NET C
 ## 📫 Connect With Me
 
 <p>
-  <a href="https://www.linkedin.com/in/abdullah-alkhatib">
+  <a href="https://www.linkedin.com/in/abdullah-alkhatib-63157a40b/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:abdullah.alkhaatib@gmail.com">
