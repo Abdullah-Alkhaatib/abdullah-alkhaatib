@@ -1,4 +1,4 @@
-# Hi, I'm Abdullah Alkhatib 👋
+# Hi, I'm Abdullah Khalil 👋
 
 ### Full Stack Software Engineer
 
