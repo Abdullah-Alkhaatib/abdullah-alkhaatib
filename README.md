@@ -2,6 +2,10 @@
 
 ### Full Stack Software Engineer
 
+🌐 **Portfolio:** [abdullahkhalil-portfolio.netlify.app](https://abdullahkhalil-portfolio.netlify.app)
+
+🔗 **LinkedIn:** [Abdullah Khalil](https://www.linkedin.com/in/abdullah-khalil-63157a40b/)
+
 I'm a Software Engineering graduate passionate about building modern, responsive, and scalable full-stack web applications.
 
 I have hands-on experience in frontend and backend development using **React.js, Angular, Node.js, Express.js, C#, and ASP.NET Core**. I work with relational and NoSQL databases, develop RESTful APIs, implement secure authentication systems, and build real-time applications.
@@ -243,6 +247,9 @@ A full-stack Human Resources Management System built using Angular and ASP.NET C
 ## 📫 Connect With Me
 
 <p>
+  <a href="https://abdullahkhalil-portfolio.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
   <a href="https://www.linkedin.com/in/abdullah-khalil-63157a40b/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
